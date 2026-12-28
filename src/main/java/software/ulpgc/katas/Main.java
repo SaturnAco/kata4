@@ -9,7 +9,7 @@ import software.ulpgc.katas.infrastructure.adapters.endpoints.HolaEndPoint;
 
 public class Main {
     static void main() {
-        Javalin.create(config -> create(config)).start(8081);
+        Javalin.create(Main::create).start(8081);
     }
 
     private static void create(JavalinConfig config) {
